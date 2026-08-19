@@ -1,0 +1,27 @@
+{
+    "id": "7EF5C44E",
+    "path": "D:/Desktop/snap-analysis/generate_figure.R",
+    "project_path": "generate_figure.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1787018101455.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "10,54",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1787018555,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1787018555474,
+    "read_only": false,
+    "read_only_alternatives": []
+}
